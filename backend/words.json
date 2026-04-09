@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "word": "die Besprechung",
+    "translation": "the meeting",
+    "category": "office",
+    "example_de": "Die Besprechung beginnt um neun Uhr.",
+    "example_en": "The meeting starts at nine o'clock.",
+    "grammar": "noun, feminine"
+  },
+  {
+    "id": 2,
+    "word": "der Kollege",
+    "translation": "the colleague (male)",
+    "category": "office",
+    "example_de": "Mein Kollege hilft mir bei der Aufgabe.",
+    "example_en": "My colleague helps me with the task.",
+    "grammar": "noun, masculine"
+  },
+  {
+    "id": 3,
+    "word": "die Deadline",
+    "translation": "the deadline",
+    "category": "office",
+    "example_de": "Die Deadline ist morgen.",
+    "example_en": "The deadline is tomorrow.",
+    "grammar": "noun, feminine"
+  },
+  {
+    "id": 4,
+    "word": "der Kühlschrank",
+    "translation": "the refrigerator",
+    "category": "home",
+    "example_de": "Ich kaufe Milch für den Kühlschrank.",
+    "example_en": "I buy milk for the refrigerator.",
+    "grammar": "noun, masculine"
+  },
+  {
+    "id": 5,
+    "word": "aufräumen",
+    "translation": "to tidy up",
+    "category": "home",
+    "example_de": "Ich muss mein Zimmer aufräumen.",
+    "example_en": "I need to tidy up my room.",
+    "grammar": "separable verb"
+  },
+  {
+    "id": 6,
+    "word": "die Verabredung",
+    "translation": "the appointment / date",
+    "category": "social",
+    "example_de": "Ich habe eine Verabredung mit Freunden.",
+    "example_en": "I have a date with friends.",
+    "grammar": "noun, feminine"
+  },
+  {
+    "id": 7,
+    "word": "der Einparksensor",
+    "translation": "the parking sensor",
+    "category": "automotive",
+    "example_de": "Der Einparksensor erkennt Hindernisse.",
+    "example_en": "The parking sensor detects obstacles.",
+    "grammar": "noun, masculine"
+  },
+  {
+    "id": 8,
+    "word": "die künstliche Intelligenz",
+    "translation": "artificial intelligence",
+    "category": "automotive",
+    "example_de": "Die künstliche Intelligenz wird im autonomen Fahren eingesetzt.",
+    "example_en": "Artificial intelligence is used in autonomous driving.",
+    "grammar": "noun phrase, feminine"
+  },
+  {
+    "id": 9,
+    "word": "das Ultraschallsensor",
+    "translation": "the ultrasonic sensor",
+    "category": "automotive",
+    "example_de": "Der Ultraschallsensor misst die Entfernung zum Hindernis.",
+    "example_en": "The ultrasonic sensor measures the distance to the obstacle.",
+    "grammar": "noun, neuter"
+  },
+  {
+    "id": 10,
+    "word": "übrigens",
+    "translation": "by the way",
+    "category": "social",
+    "example_de": "Übrigens, hast du die E-Mail gelesen?",
+    "example_en": "By the way, did you read the email?",
+    "grammar": "adverb"
+  }
+]
